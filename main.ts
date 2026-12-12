@@ -9,7 +9,8 @@ const complaint =
 const verdict = "Hypocrite—but he saves me the toast corners, so I renew nightly.";
 const review = `${stars} ${complaint} ${verdict}`;
 
-// Gate: 1-199 characters, counted as code points so stars count fairly.
+// Gate: 1-199 characters, counted as code points so the star rating
+// counts fairly rather than by UTF-16 units.
 const characters = [...review].length;
 if (characters < 1 || characters > 199) {
   throw new Error(`review is ${characters} characters, outside 1-199`);
